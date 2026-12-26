@@ -1,0 +1,47 @@
+{
+  "id": "human-ai-perspectives",
+  "name": "Human & AI Perspectives",
+  "display_names": {
+    "vi": "Góc nhìn đa chiều: Con người & AI",
+    "en": "Human & AI Perspectives"
+  },
+  "match": "match.md",
+  "analysis": "analysis.md",
+  "content": {
+    "analysis_max_chars": 1500,
+    "enrichment_max_chars": 8000,
+    "sampling": "prefix"
+  },
+  "enrichment": {
+    "prompt": "enrichment.md",
+    "blocks": [
+      {
+        "id": "summary",
+        "type": "section",
+        "tools": [],
+        "primary": true
+      },
+      {
+        "id": "pro_perspective",
+        "type": "section",
+        "tools": []
+      },
+      {
+        "id": "con_perspective",
+        "type": "section",
+        "tools": []
+      },
+      {
+        "id": "community_discussion",
+        "type": "section",
+        "tools": [],
+        "optional": true
+      },
+      {
+        "id": "youtube_angle",
+        "type": "section",
+        "tools": []
+      }
+    ]
+  }
+}
