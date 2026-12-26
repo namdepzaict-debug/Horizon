@@ -1,0 +1,39 @@
+name: Daily Horizon Summary
+
+on:
+  schedule:
+    # 01:30 UTC = 08:30 giờ Việt Nam (chạy sớm 30 phút để trừ độ trễ của GitHub Actions, tin sẽ về Discord quanh 09:00 sáng)
+    - cron: '30 1 * * *'
+  workflow_dispatch: # Cho phép bấm chạy thủ công bất cứ lúc nào để kiểm tra
+
+jobs:
+  daily-summary:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.26"
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Prepare GitHub Actions config
+        run: cp data/config.github.json data/config.json
+
+      - name: Run Horizon
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          HORIZON_WEBHOOK_URL: ${{ secrets.HORIZON_WEBHOOK_URL }}
+        run: uv run horizon --hours 24
