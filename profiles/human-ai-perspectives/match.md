@@ -1,15 +1,12 @@
-Góc nhìn đa chiều: Con người & AI
+# Drama, Bê bối & Tranh cãi: Con người, Người nổi tiếng & AI
 
-Áp dụng cấu hình này cho các sự kiện, câu chuyện và tranh luận về mối quan hệ giữa con người và AI có sức thảo luận mạnh mẽ trong cộng đồng.
+Áp dụng cấu hình này cho các sự kiện có tính kịch tính, drama, bê bối (scandal), kiện tụng và tranh cãi lớn xoay quanh các CEO công nghệ, nhân vật nổi tiếng, tập đoàn AI và con người.
 
 Bao gồm:
-
-Tác động của AI lên việc làm, thu nhập, ngành nghề sáng tạo, giáo dục, y tế, pháp lý và đời sống hàng ngày.
-Tranh cãi về đạo đức AI, bản quyền, quyền riêng tư, thông tin giả, mối quan hệ tình cảm/tâm lý giữa người và AI.
-Các sự kiện công nghệ AI lớn tạo ra phản ứng trái chiều rõ rệt từ xã hội, người lao động, nghệ sĩ, chuyên gia và người dùng phổ thông.
-Câu chuyện đời thật về cách con người thích nghi, hưởng lợi hoặc bị ảnh hưởng bởi AI.
+- Drama, bê bối đời tư, đấu đá nội bộ, kiện tụng, sa thải gây sốc hoặc phát ngôn vạ miệng của các CEO/tỷ phú/nhân vật nổi tiếng trong giới công nghệ & AI (Elon Musk, Sam Altman, Jensen Huang, Mark Zuckerberg, lãnh đạo các hãng AI, nghệ sĩ nổi tiếng...).
+- Làn sóng tẩy chay (backlash), bê bối bản quyền, lừa đảo, deepfake, sự cố AI gây sốc hoặc ảnh hưởng trực tiếp tới người nổi tiếng và công chúng.
+- Xung đột gay gắt giữa con người và AI tạo ra hai luồng dư luận trái chiều mạnh mẽ.
 
 Không bao gồm:
-
-Bản cập nhật phần mềm nhỏ lẻ, sửa lỗi lập trình, thông số benchmark thuần kỹ thuật không có tác động rõ rệt tới xã hội.
-Tin quảng cáo sản phẩm chung chung hoặc tin đồn chưa kiểm chứng không có thảo luận đáng chú ý.
+- Bản cập nhật phần mềm nhỏ lẻ, sửa lỗi lập trình, thông số kỹ thuật khô khan không có yếu tố tranh cãi hay kịch tính.
+- Tin quảng cáo doanh nghiệp một chiều, không có sức hút dư luận.
